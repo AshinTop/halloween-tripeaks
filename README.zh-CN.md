@@ -4,7 +4,7 @@
 
 **三座牌塔，一路糖果，再留一座月光桥。** Trick-or-Treat TriPeaks 是为 [FreeCell Game](https://freecell-game.top/) 创作的万圣节三峰纸牌游戏。连接相邻点数，清空牌峰，利用连续收牌赚来的月光桥接续断开的路线。黑猫 J、女巫 Q 和南瓜 K 都是专门绘制的原创牌面。
 
-**[在线试玩](https://halloween-tripeaks.crazy3d.org/)** · [万圣节游戏总合集](https://github.com/AshinTop/halloween-games) · [嵌入说明](EMBEDDING.md) · [设计说明](DESIGN.md)
+**[在线试玩](https://crazy3d.org/halloween-tripeaks)** · [万圣节游戏总合集](https://github.com/AshinTop/halloween-games) · [嵌入说明](EMBEDDING.md) · [设计说明](DESIGN.md)
 
 **文档语言：** English、简体中文、Español、Português (Brasil)、日本語。**游戏界面目前仅支持英语和简体中文**；西班牙语、葡萄牙语和日语版本为完整说明文档，并非已实现的界面翻译。
 
@@ -64,6 +64,8 @@
 
 ## 嵌入你的站点
 
+玩家页面：[在 Crazy3D 游玩](https://crazy3d.org/halloween-tripeaks)。嵌入时使用游戏直连地址 `https://halloween-tripeaks.crazy3d.org/`，不要把 Crazy3D 游戏介绍页用作 iframe；下方示例保留游戏子域名。
+
 ```html
 <iframe src="https://halloween-tripeaks.crazy3d.org/"
   title="Trick-or-Treat TriPeaks"
@@ -93,10 +95,10 @@ npm test
 
 ## 下一段月光小冒险 🍬
 
-- [Haunted FreeCell](https://halloween-freecell.crazy3d.org/) · [源码](https://github.com/AshinTop/halloween-freecell) — 经典空当接龙与灯笼救援残局.
-- [Pumpkin Shift](https://halloween-pumpkin-shift.crazy3d.org/) · [源码](https://github.com/AshinTop/halloween-pumpkin-shift) — 带月光滑行的数字滑块谜题.
-- [Witch’s Candy Blocks](https://halloween-block-blast.crazy3d.org/) · [源码](https://github.com/AshinTop/halloween-block-blast) — 8×8 糖果方块摆放消除.
-- [Pumpkin 2048](https://halloween-2048.crazy3d.org/) · [源码](https://github.com/AshinTop/halloween-2048) — 经典合并与灯笼试炼.
+- [Haunted FreeCell](https://crazy3d.org/halloween-freecell) · [源码](https://github.com/AshinTop/halloween-freecell) — 经典空当接龙与灯笼救援残局.
+- [Pumpkin Shift](https://crazy3d.org/halloween-pumpkin-shift) · [源码](https://github.com/AshinTop/halloween-pumpkin-shift) — 带月光滑行的数字滑块谜题.
+- [Witch’s Candy Blocks](https://crazy3d.org/halloween-block-blast) · [源码](https://github.com/AshinTop/halloween-block-blast) — 8×8 糖果方块摆放消除.
+- [Pumpkin 2048](https://crazy3d.org/midnight-pumpkin-2048) · [源码](https://github.com/AshinTop/halloween-2048) — 经典合并与灯笼试炼.
 
 ## 制作说明与支持
 

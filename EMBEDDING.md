@@ -1,5 +1,13 @@
 # FreeCell 主站嵌入
 
+## Player page and iframe source / 玩家页面与嵌入地址
+
+- Player page / 玩家页面: [Crazy3D](https://crazy3d.org/halloween-tripeaks)
+- Iframe source / iframe 地址: `https://halloween-tripeaks.crazy3d.org/`
+
+Use the game subdomain for iframe embedding, not the Crazy3D player page. 游戏嵌入请使用上面的独立子域名，不要嵌入 Crazy3D 游戏页面。
+
+
 推荐站点 **freecell-game.top**。此游戏始终使用有界窗口，自行按 iframe 尺寸排布，主站不应强制锁定竖屏。
 
 ```html

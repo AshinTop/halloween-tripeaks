@@ -4,7 +4,7 @@
 
 **Três torres, uma trilha de doces e um atalho sob o luar.** Trick-or-Treat TriPeaks é uma paciência de Halloween criada para o [FreeCell Game](https://freecell-game.top/). Encadeie cartas de valor vizinho, limpe os picos e ganhe uma ponte lunar para continuar uma sequência difícil. Valetes de gato preto, damas bruxas e reis de abóbora dão personalidade às cartas originais.
 
-**[Jogar agora](https://halloween-tripeaks.crazy3d.org/)** · [Coleção de Halloween](https://github.com/AshinTop/halloween-games) · [Guia de incorporação](EMBEDDING.md) · [Notas de design](DESIGN.md)
+**[Jogar agora](https://crazy3d.org/halloween-tripeaks)** · [Coleção de Halloween](https://github.com/AshinTop/halloween-games) · [Guia de incorporação](EMBEDDING.md) · [Notas de design](DESIGN.md)
 
 **Idiomas da documentação:** English, 简体中文, Español, Português (Brasil), 日本語. **Interface do jogo:** apenas inglês e chinês simplificado. Os demais idiomas do README não significam que os menus do jogo já foram traduzidos.
 
@@ -64,6 +64,8 @@ Interface real capturada em um iframe compacto no navegador. A imagem mostra a o
 
 ## Coloque o jogo no seu site
 
+Página para jogar: [Jogar na Crazy3D](https://crazy3d.org/halloween-tripeaks). Para incorporar o jogo, use o endereço direto `https://halloween-tripeaks.crazy3d.org/`, não a página da Crazy3D. O exemplo de iframe abaixo mantém o subdomínio do jogo.
+
 ```html
 <iframe src="https://halloween-tripeaks.crazy3d.org/"
   title="Trick-or-Treat TriPeaks"
@@ -93,10 +95,10 @@ O código do jogo não exige conta, API remota, SDK de anúncios nem CDN de arqu
 
 ## Outras aventuras ao luar 🍬
 
-- [Haunted FreeCell](https://halloween-freecell.crazy3d.org/) · [Código](https://github.com/AshinTop/halloween-freecell) — FreeCell clássico e finais Lantern Rescue.
-- [Pumpkin Shift](https://halloween-pumpkin-shift.crazy3d.org/) · [Código](https://github.com/AshinTop/halloween-pumpkin-shift) — Quebra-cabeças deslizantes com Moon Glides.
-- [Witch’s Candy Blocks](https://halloween-block-blast.crazy3d.org/) · [Código](https://github.com/AshinTop/halloween-block-blast) — Encaixe blocos de doces em um tabuleiro 8×8.
-- [Pumpkin 2048](https://halloween-2048.crazy3d.org/) · [Código](https://github.com/AshinTop/halloween-2048) — Fusões clássicas e Lantern Trials.
+- [Haunted FreeCell](https://crazy3d.org/halloween-freecell) · [Código](https://github.com/AshinTop/halloween-freecell) — FreeCell clássico e finais Lantern Rescue.
+- [Pumpkin Shift](https://crazy3d.org/halloween-pumpkin-shift) · [Código](https://github.com/AshinTop/halloween-pumpkin-shift) — Quebra-cabeças deslizantes com Moon Glides.
+- [Witch’s Candy Blocks](https://crazy3d.org/halloween-block-blast) · [Código](https://github.com/AshinTop/halloween-block-blast) — Encaixe blocos de doces em um tabuleiro 8×8.
+- [Pumpkin 2048](https://crazy3d.org/midnight-pumpkin-2048) · [Código](https://github.com/AshinTop/halloween-2048) — Fusões clássicas e Lantern Trials.
 
 ## Créditos e apoio
 

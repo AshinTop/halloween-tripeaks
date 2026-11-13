@@ -4,7 +4,7 @@
 
 **3 つの塔、お菓子の道、そして月明かりの近道。** Trick-or-Treat TriPeaks は [FreeCell Game](https://freecell-game.top/) のために作られたハロウィンのソリティアです。隣り合う数字のカードをつなぎ、山を片づけ、連続で取ったごほうびの「月の橋」で難しい場面を越えましょう。黒猫の J、魔女の Q、かぼちゃの K はオリジナルの絵柄です。
 
-**[今すぐ遊ぶ](https://halloween-tripeaks.crazy3d.org/)** · [ハロウィンゲーム集](https://github.com/AshinTop/halloween-games) · [埋め込みガイド](EMBEDDING.md) · [設計ノート](DESIGN.md)
+**[今すぐ遊ぶ](https://crazy3d.org/halloween-tripeaks)** · [ハロウィンゲーム集](https://github.com/AshinTop/halloween-games) · [埋め込みガイド](EMBEDDING.md) · [設計ノート](DESIGN.md)
 
 **README の言語：** English、简体中文、Español、Português (Brasil)、日本語。**ゲーム内の表示は英語と簡体字中国語のみ**です。日本語などの README があっても、ゲームのメニューがその言語に対応しているわけではありません。
 
@@ -64,6 +64,8 @@
 
 ## 自分のサイトに埋め込む
 
+プレイヤー向けページ：[Crazy3D で遊ぶ](https://crazy3d.org/halloween-tripeaks)。埋め込みには Crazy3D の紹介ページではなく、ゲームの直接 URL `https://halloween-tripeaks.crazy3d.org/` を使用してください。下の iframe 例ではゲームのサブドメインを使用しています。
+
 ```html
 <iframe src="https://halloween-tripeaks.crazy3d.org/"
   title="Trick-or-Treat TriPeaks"
@@ -93,10 +95,10 @@ npm test
 
 ## 月明かりの下でもうひと遊び 🍬
 
-- [Haunted FreeCell](https://halloween-freecell.crazy3d.org/) · [ソース](https://github.com/AshinTop/halloween-freecell) — 定番 FreeCell と Lantern Rescue の終盤パズル.
-- [Pumpkin Shift](https://halloween-pumpkin-shift.crazy3d.org/) · [ソース](https://github.com/AshinTop/halloween-pumpkin-shift) — Moon Glide を使う数字スライドパズル.
-- [Witch’s Candy Blocks](https://halloween-block-blast.crazy3d.org/) · [ソース](https://github.com/AshinTop/halloween-block-blast) — 8×8 の盤面にキャンディーブロックを配置.
-- [Pumpkin 2048](https://halloween-2048.crazy3d.org/) · [ソース](https://github.com/AshinTop/halloween-2048) — 定番の数字合成と Lantern Trials.
+- [Haunted FreeCell](https://crazy3d.org/halloween-freecell) · [ソース](https://github.com/AshinTop/halloween-freecell) — 定番 FreeCell と Lantern Rescue の終盤パズル.
+- [Pumpkin Shift](https://crazy3d.org/halloween-pumpkin-shift) · [ソース](https://github.com/AshinTop/halloween-pumpkin-shift) — Moon Glide を使う数字スライドパズル.
+- [Witch’s Candy Blocks](https://crazy3d.org/halloween-block-blast) · [ソース](https://github.com/AshinTop/halloween-block-blast) — 8×8 の盤面にキャンディーブロックを配置.
+- [Pumpkin 2048](https://crazy3d.org/midnight-pumpkin-2048) · [ソース](https://github.com/AshinTop/halloween-2048) — 定番の数字合成と Lantern Trials.
 
 ## 制作クレジットと応援
 

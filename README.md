@@ -4,7 +4,7 @@
 
 **Three towers, a trail of sweets, and one well-timed moonlit shortcut.** Trick-or-Treat TriPeaks is a Halloween solitaire game made for [FreeCell Game](https://freecell-game.top/). Link higher-or-lower cards, clear the peaks, and earn a Moon Bridge to rescue a difficult chain. Original black-cat Jacks, witch Queens, and pumpkin Kings make the table feel like a small autumn celebration.
 
-**[Play online](https://halloween-tripeaks.crazy3d.org/)** · [All Halloween games](https://github.com/AshinTop/halloween-games) · [Embedding guide](EMBEDDING.md) · [Design notes](DESIGN.md)
+**[Play online](https://crazy3d.org/halloween-tripeaks)** · [All Halloween games](https://github.com/AshinTop/halloween-games) · [Embedding guide](EMBEDDING.md) · [Design notes](DESIGN.md)
 
 **Document languages:** English, 简体中文, Español, Português (Brasil), 日本語. **Game interface:** English and Simplified Chinese only; the other README languages do not add in-game translations.
 
@@ -64,6 +64,8 @@ Actual game interface in a compact browser iframe. This illustrates the layout; 
 
 ## Embed it on your site
 
+Player page: [Play on Crazy3D](https://crazy3d.org/halloween-tripeaks). For embedding, use the direct game URL `https://halloween-tripeaks.crazy3d.org/`, not the Crazy3D page. Keep the iframe example below on the game subdomain.
+
 ```html
 <iframe src="https://halloween-tripeaks.crazy3d.org/"
   title="Trick-or-Treat TriPeaks"
@@ -93,10 +95,10 @@ The game source does not require an account, remote API, advertising SDK, or ext
 
 ## More moonlit adventures 🍬
 
-- [Haunted FreeCell](https://halloween-freecell.crazy3d.org/) · [Source](https://github.com/AshinTop/halloween-freecell) — Classic FreeCell and Lantern Rescue endgames.
-- [Pumpkin Shift](https://halloween-pumpkin-shift.crazy3d.org/) · [Source](https://github.com/AshinTop/halloween-pumpkin-shift) — Number-sliding rooms with Moon Glides.
-- [Witch’s Candy Blocks](https://halloween-block-blast.crazy3d.org/) · [Source](https://github.com/AshinTop/halloween-block-blast) — 8×8 candy-block placement.
-- [Pumpkin 2048](https://halloween-2048.crazy3d.org/) · [Source](https://github.com/AshinTop/halloween-2048) — Classic merging and Lantern Trials.
+- [Haunted FreeCell](https://crazy3d.org/halloween-freecell) · [Source](https://github.com/AshinTop/halloween-freecell) — Classic FreeCell and Lantern Rescue endgames.
+- [Pumpkin Shift](https://crazy3d.org/halloween-pumpkin-shift) · [Source](https://github.com/AshinTop/halloween-pumpkin-shift) — Number-sliding rooms with Moon Glides.
+- [Witch’s Candy Blocks](https://crazy3d.org/halloween-block-blast) · [Source](https://github.com/AshinTop/halloween-block-blast) — 8×8 candy-block placement.
+- [Pumpkin 2048](https://crazy3d.org/midnight-pumpkin-2048) · [Source](https://github.com/AshinTop/halloween-2048) — Classic merging and Lantern Trials.
 
 ## Credits and a little support
 
