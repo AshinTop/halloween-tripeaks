@@ -3,7 +3,7 @@
 ## Player page and iframe source / 玩家页面与嵌入地址
 
 - Player page / 玩家页面: [Crazy3D](https://crazy3d.org/halloween-tripeaks)
-- Iframe source / iframe 地址: `https://halloween-tripeaks.crazy3d.org/`
+- Iframe source / iframe 地址: `https://crazy3d.org/embed/halloween-tripeaks/`
 
 Use the game subdomain for iframe embedding, not the Crazy3D player page. 游戏嵌入请使用上面的独立子域名，不要嵌入 Crazy3D 游戏页面。
 
@@ -11,7 +11,7 @@ Use the game subdomain for iframe embedding, not the Crazy3D player page. 游戏
 推荐站点 **freecell-game.top**。此游戏始终使用有界窗口，自行按 iframe 尺寸排布，主站不应强制锁定竖屏。
 
 ```html
-<iframe src="https://halloween-tripeaks.crazy3d.org/" title="Trick-or-Treat TriPeaks" width="100%" height="654" allow="fullscreen" scrolling="no" style="display:block;border:0"></iframe>
+<iframe src="https://crazy3d.org/embed/halloween-tripeaks/" title="Trick-or-Treat TriPeaks" width="100%" height="654" allow="fullscreen" scrolling="no" style="display:block;border:0"></iframe>
 ```
 
 主站桌面游戏区基线 **1160×654 CSS px**；手机使用主站实际分配的高度，扣除外部工具栏。设计窗口：1160×654、390×794、390×650、844×340。原站的 `mobile` / `auto_mobile` 强制比例标志建议关闭。

@@ -42,7 +42,7 @@ Una retirada normal suma 10 puntos más la cadena actual × 5. Quitar la carta s
 
 ## Elegir y compartir
 
-[Journey 1](https://halloween-tripeaks.crazy3d.org/?level=1) abre la campaña. [Classic con semilla 12345](https://halloween-tripeaks.crazy3d.org/?mode=classic&seed=12345) comparte una mezcla concreta. Elegir Classic otra vez genera una nueva; reiniciar repite la actual. Un [reto diario fechado](https://halloween-tripeaks.crazy3d.org/?mode=daily&date=2026-10-31) conserva el día UTC exacto.
+[Journey 1](https://crazy3d.org/embed/halloween-tripeaks/?level=1) abre la campaña. [Classic con semilla 12345](https://crazy3d.org/embed/halloween-tripeaks/?mode=classic&seed=12345) comparte una mezcla concreta. Elegir Classic otra vez genera una nueva; reiniciar repite la actual. Un [reto diario fechado](https://crazy3d.org/embed/halloween-tripeaks/?mode=daily&date=2026-10-31) conserva el día UTC exacto.
 
 La partida actual, mejores resultados y preferencias se guardan localmente. Los parámetros explícitos del enlace abren la partida solicitada. El historial de deshacer dura la sesión de la página.
 
@@ -60,14 +60,14 @@ La partida actual, mejores resultados y preferencias se guardan localmente. Los 
 
 Interfaz real capturada en un iframe compacto del navegador. Ilustra la distribución de los controles; no es una prueba de rendimiento en un teléfono físico.
 
-[Ver la introducción de 24 segundos](https://halloween-tripeaks.crazy3d.org/intro.html) · [Descargar el MP4 con subtítulos](docs/media/intro.mp4). Este vídeo silencioso está montado con capturas reales del juego, no con una partida grabada de forma continua. Las imágenes reflejan la interfaz del momento de la captura y pueden ser anteriores a mejoras visuales posteriores.
+[Ver la introducción de 24 segundos](https://crazy3d.org/embed/halloween-tripeaks/intro.html) · [Descargar el MP4 con subtítulos](docs/media/intro.mp4). Este vídeo silencioso está montado con capturas reales del juego, no con una partida grabada de forma continua. Las imágenes reflejan la interfaz del momento de la captura y pueden ser anteriores a mejoras visuales posteriores.
 
 ## Añádelo a tu sitio
 
-Página para jugar: [Jugar en Crazy3D](https://crazy3d.org/halloween-tripeaks). Para incrustar el juego, utiliza la URL directa `https://halloween-tripeaks.crazy3d.org/`, no la página de Crazy3D. El ejemplo de iframe de abajo conserva el subdominio del juego.
+Página para jugar: [Jugar en Crazy3D](https://crazy3d.org/halloween-tripeaks). Para incrustar el juego, utiliza la URL directa `https://crazy3d.org/embed/halloween-tripeaks/`, no la página de Crazy3D. El ejemplo de iframe de abajo
 
 ```html
-<iframe src="https://halloween-tripeaks.crazy3d.org/"
+<iframe src="https://crazy3d.org/embed/halloween-tripeaks/"
   title="Trick-or-Treat TriPeaks"
   style="display:block;width:100%;height:654px;border:0"
   allow="fullscreen" allowfullscreen></iframe>
