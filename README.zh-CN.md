@@ -42,7 +42,7 @@
 
 ## 选择与分享牌局
 
-[旅程 1](https://halloween-tripeaks.crazy3d.org/?level=1) 是固定关卡的起点。[经典种子 12345](https://halloween-tripeaks.crazy3d.org/?mode=classic&seed=12345) 可分享同一副洗牌；再次选择经典模式会生成新局，重开则保留当前牌局。[指定日期的每日挑战](https://halloween-tripeaks.crazy3d.org/?mode=daily&date=2026-10-31) 固定使用对应的 UTC 日期。
+[旅程 1](https://crazy3d.org/embed/halloween-tripeaks/?level=1) 是固定关卡的起点。[经典种子 12345](https://crazy3d.org/embed/halloween-tripeaks/?mode=classic&seed=12345) 可分享同一副洗牌；再次选择经典模式会生成新局，重开则保留当前牌局。[指定日期的每日挑战](https://crazy3d.org/embed/halloween-tripeaks/?mode=daily&date=2026-10-31) 固定使用对应的 UTC 日期。
 
 当前进度、最佳成绩和偏好保存在本地。链接参数明确指定牌局时，会打开该局。撤销历史仅在本次页面会话中保留。
 
@@ -60,14 +60,14 @@
 
 截图来自真实浏览器中的紧凑 iframe，用于说明布局，不代表实体手机性能测试。
 
-[观看 24 秒介绍视频](https://halloween-tripeaks.crazy3d.org/intro.html) · [下载带字幕 MP4](docs/media/intro.mp4)。视频无声，由实际游戏截图编排而成，并非连续操作录像。截图和视频记录的是拍摄时的界面，可能早于后续视觉细节更新。
+[观看 24 秒介绍视频](https://crazy3d.org/embed/halloween-tripeaks/intro.html) · [下载带字幕 MP4](docs/media/intro.mp4)。视频无声，由实际游戏截图编排而成，并非连续操作录像。截图和视频记录的是拍摄时的界面，可能早于后续视觉细节更新。
 
 ## 嵌入你的站点
 
-玩家页面：[在 Crazy3D 游玩](https://crazy3d.org/halloween-tripeaks)。嵌入时使用游戏直连地址 `https://halloween-tripeaks.crazy3d.org/`，不要把 Crazy3D 游戏介绍页用作 iframe；下方示例保留游戏子域名。
+玩家页面：[在 Crazy3D 游玩](https://crazy3d.org/halloween-tripeaks)。嵌入时使用游戏直连地址 `https://crazy3d.org/embed/halloween-tripeaks/`，不要把 Crazy3D 游戏介绍页用作 iframe；
 
 ```html
-<iframe src="https://halloween-tripeaks.crazy3d.org/"
+<iframe src="https://crazy3d.org/embed/halloween-tripeaks/"
   title="Trick-or-Treat TriPeaks"
   style="display:block;width:100%;height:654px;border:0"
   allow="fullscreen" allowfullscreen></iframe>

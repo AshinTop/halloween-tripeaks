@@ -42,7 +42,7 @@ Normal removals score 10 points plus the current chain × 5. Removing a peak’s
 
 ## Choose and share a deal
 
-[Journey 1](https://halloween-tripeaks.crazy3d.org/?level=1) begins the authored campaign. [Classic seed 12345](https://halloween-tripeaks.crazy3d.org/?mode=classic&seed=12345) shares a shuffle; selecting Classic again creates another, while Restart replays the current one. [A dated daily deal](https://halloween-tripeaks.crazy3d.org/?mode=daily&date=2026-10-31) preserves its exact UTC date.
+[Journey 1](https://crazy3d.org/embed/halloween-tripeaks/?level=1) begins the authored campaign. [Classic seed 12345](https://crazy3d.org/embed/halloween-tripeaks/?mode=classic&seed=12345) shares a shuffle; selecting Classic again creates another, while Restart replays the current one. [A dated daily deal](https://crazy3d.org/embed/halloween-tripeaks/?mode=daily&date=2026-10-31) preserves its exact UTC date.
 
 Current play, best results, and preferences are saved locally. Explicit URL parameters start the requested deal. Undo history lasts for the page session.
 
@@ -60,14 +60,14 @@ Current play, best results, and preferences are saved locally. Explicit URL para
 
 Actual game interface in a compact browser iframe. This illustrates the layout; it is not a physical-phone performance test.
 
-[Watch the 24-second introduction](https://halloween-tripeaks.crazy3d.org/intro.html) · [Download the captioned MP4](docs/media/intro.mp4). This silent visual tour is assembled from actual game screenshots, not a continuous gameplay recording. The screenshots and video show captured interface states and may predate later visual refinements.
+[Watch the 24-second introduction](https://crazy3d.org/embed/halloween-tripeaks/intro.html) · [Download the captioned MP4](docs/media/intro.mp4). This silent visual tour is assembled from actual game screenshots, not a continuous gameplay recording. The screenshots and video show captured interface states and may predate later visual refinements.
 
 ## Embed it on your site
 
-Player page: [Play on Crazy3D](https://crazy3d.org/halloween-tripeaks). For embedding, use the direct game URL `https://halloween-tripeaks.crazy3d.org/`, not the Crazy3D page. Keep the iframe example below on the game subdomain.
+Player page: [Play on Crazy3D](https://crazy3d.org/halloween-tripeaks). For embedding, use the direct game URL `https://crazy3d.org/embed/halloween-tripeaks/`, not the Crazy3D page.
 
 ```html
-<iframe src="https://halloween-tripeaks.crazy3d.org/"
+<iframe src="https://crazy3d.org/embed/halloween-tripeaks/"
   title="Trick-or-Treat TriPeaks"
   style="display:block;width:100%;height:654px;border:0"
   allow="fullscreen" allowfullscreen></iframe>
